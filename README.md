@@ -188,6 +188,17 @@ Before and after comparison of {{transformation}}, side-by-side layout, clear di
 
 ```text
 Professional logo mockup on {{surface/product}}, realistic lighting, commercial presentation, high quality, branding showcase
+
+### 18. Lit Amber Hero With Copy Space
+**Best for:** Home fragrance, candles, ambient launches, warm seasonal hero frames (`4:5`)
+
+```text
+Commercial lifestyle packshot of a single {{product}} in matte amber glass with a cream label printed {{label_text}}, one lit wick with a small steady flame, standing on a {{surface}}, warm side light from camera left, faint window shadow across the surface, deep taupe wall behind, glow through the glass at the lower third, 85mm f/2.8, generous empty wall space above the flame for copy, clean negative space in the upper third
+```
+
+- **Tip:** Naming the label text and the flame is what stops this returning a blank mockup. My first render without them came back with an unreadable label and an unlit wick.
+- **Negative space:** Keep the top third empty; the warm glow sits low so a headline or price reads without fighting it.
+
 ```
 
 ---
